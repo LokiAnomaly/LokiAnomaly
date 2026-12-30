@@ -38,6 +38,9 @@ I enjoy understanding how systems actually work, identifying their limitations, 
 - **[OpenAE5](https://github.com/LokiAnomaly/OpenAE5)**  
   An alternative control application for Creative Sound Blaster AE-series sound cards.
 
+- **[OpenBoardView — .NET Port](https://github.com/LokiAnomaly/OpenBoardView/tree/master/dotnet)**  
+  A C#/.NET port of OpenBoardView for inspecting PCB layouts, components, pins, and electrical nets through boardview files.
+
 - **[OpenLCR Studio](https://github.com/LokiAnomaly/openlcr-studio)**  
   Windows desktop application for FNIRSI LCR-P1 firmware building, flashing, and PC-based measurement.
 
@@ -52,8 +55,8 @@ I enjoy understanding how systems actually work, identifying their limitations, 
 
 ### Desktop Software & Infrastructure
 
-- **[Takeout Studio — Native Slint Port](https://github.com/LokiAnomaly/takeout-studio)** · [Releases](https://github.com/LokiAnomaly/takeout-studio/releases/)  
-  Native Windows desktop port of Takeout Studio, built with Rust and Slint. Restores Google Photos Takeout dates and metadata, audits archives, handles duplicates, and supports resumable exports. Retains the original application's export engine while replacing its frontend with a standalone native executable.
+- **[Takeout Studio — Native Slint Port](https://github.com/LokiAnomaly/takeout-studio)**  
+  Native Windows desktop port built with Rust and Slint. Restores Google Photos Takeout dates and metadata, audits archives, handles duplicates, and supports resumable exports while retaining the original export engine.
 
 - **[Keris Studio](https://github.com/LokiAnomaly/keris-studio)**  
   Alternative software for the ASUS ROG Keris AimPoint mouse.
