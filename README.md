@@ -52,6 +52,9 @@ I enjoy understanding how systems actually work, identifying their limitations, 
 
 ### Desktop Software & Infrastructure
 
+- **[Takeout Studio — Native Slint Port](https://github.com/LokiAnomaly/takeout-studio)** · [Releases](https://github.com/LokiAnomaly/takeout-studio/releases/)  
+  Native Windows desktop port of Takeout Studio, built with Rust and Slint. Restores Google Photos Takeout dates and metadata, audits archives, handles duplicates, and supports resumable exports. Retains the original application's export engine while replacing its frontend with a standalone native executable.
+
 - **[Keris Studio](https://github.com/LokiAnomaly/keris-studio)**  
   Alternative software for the ASUS ROG Keris AimPoint mouse.
 
