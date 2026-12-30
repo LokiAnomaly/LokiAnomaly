@@ -38,7 +38,7 @@ I enjoy understanding how systems actually work, identifying their limitations, 
 - **[OpenAE5](https://github.com/LokiAnomaly/OpenAE5)**  
   An alternative control application for Creative Sound Blaster AE-series sound cards.
 
-- **[OpenBoardView — .NET Port](https://github.com/LokiAnomaly/OpenBoardView/tree/master/dotnet)**  
+- **[OpenBoardView — .NET Port](https://github.com/LokiAnomaly/OpenBoardView.Net)**  
   A C#/.NET port of OpenBoardView for inspecting PCB layouts, components, pins, and electrical nets through boardview files.
 
 - **[OpenLCR Studio](https://github.com/LokiAnomaly/openlcr-studio)**  
